@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Michael's Mobile Repair</title>
+  <meta name="description" content="Michael's Mobile Repair - Tutorials, Services & Spare Parts"/>
+  <style>
+    :root{--accent:#0ea5a4;--bg:#0f172a;--card:#0b1220;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:linear-gradient(180deg,#071028 0%, #071a2a 100%);color:#e6eef6}
+    .container{max-width:1000px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:64px;height:64px;border-radius:12px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;color:#012;box-shadow:0 6px 18px rgba(2,6,23,.6)}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin:6px 0 20px}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px}
+    @media(min-width:820px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:rgba(255,255,255,0.03);padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,.6)}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:#012;font-weight:600;text-decoration:none}
+    .services{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .service{background:rgba(255,255,255,0.02);padding:10px;border-radius:8px}
+    .videos iframe{width:100%;height:200px;border-radius:8px;border:0}
+    footer{margin-top:18px;color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .contact-list{list-style:none;padding:0;margin:0;display:flex;gap:10px}
+    .contact-list li a{color:var(--accent);text-decoration:none}
+    .shop-grid{display:grid;grid-template-columns:1fr;gap:10px}
+    @media(min-width:520px){.shop-grid{grid-template-columns:repeat(2,1fr)}}
+    .product{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:12px;border-radius:8px}
+    .small{font-size:0.9rem;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">MM</div>
+      <div>
+        <h1>Michael's Mobile Repair</h1>
+        <p class="lead">Tutorials, repairs, spare parts & mobile unlocking — tutorials for technicians and fast local service.</p>
+      </div>
+    </header>
+
+    <main class="grid" style="margin-top:18px">
+      <section class="card">
+        <h2>About</h2>
+        <p class="small">Hi — I'm Michael. I fix phones, post tutorial videos, and sell replacement parts. This site shows services, recent tutorials, and how to contact me.</p>
+
+        <h3 style="margin-top:12px">Services</h3>
+        <div class="services">
+          <div class="service"><strong>Board-level repair</strong><div class="small">IC replacement, trace repair, soldering</div></div>
+          <div class="service"><strong>Software & Unlocking</strong><div class="small">Flashing, FRP remove, network unlock</div></div>
+          <div class="service"><strong>Screen & Battery</strong><div class="small">Screen replacement, battery change</div></div>
+          <div class="service"><strong>Cleaning & Diagnostics</strong><div class="small">Water damage check, diagnostics</div></div>
+        </div>
+
+        <h3 style="margin-top:14px">Latest tutorial</h3>
+        <div class="videos">
+          <!-- Replace src with your YouTube video link -->
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video" allowfullscreen></iframe>
+        </div>
+
+        <h3 style="margin-top:14px">Contact & Book</h3>
+        <p class="small">To book repairs or ask a question: <a class="btn" href="mailto:your-email@example.com">Email me</a> — or call/WhatsApp at <strong>+234 800 000 0000</strong> (replace with your number).</p>
+      </section>
+
+      <aside class="card">
+        <h3>Shop (spare parts)</h3>
+        <div class="shop-grid">
+          <div class="product"><strong>iPhone Screen</strong><div class="small">Availability: Limited<br>Price: Contact</div></div>
+          <div class="product"><strong>Battery (Android)</strong><div class="small">Most models in stock</div></div>
+        </div>
+
+        <h3 style="margin-top:12px">Quick links</h3>
+        <ul class="small">
+          <li>Facebook: <a href="#">Michael's Mobile Repair</a></li>
+          <li>YouTube: <a href="#">@michealmajesty1012</a></li>
+          <li>TikTok: <a href="#">@michealmajesty1012</a></li>
+        </ul>
+
+        <h3 style="margin-top:12px">Payments</h3>
+        <p class="small">Accept mobile money / bank transfer. Add online payments later with a store widget (e.g. Ecwid, Shopify Lite).</p>
+
+        <h3 style="margin-top:12px">Opening hours</h3>
+        <p class="small">Mon–Fri: 9am–6pm<br>Sat: 9am–2pm<br>Sun: Closed</p>
+      </aside>
+    </main>
+
+    <footer class="container" style="margin-top:18px">
+      <div class="card" style="width:100%">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+          <div>
+            <strong>Michael's Mobile Repair</strong>
+            <div class="small">Lagos, Nigeria</div>
+          </div>
+          <div>
+            <ul class="contact-list">
+              <li><a href="#">Facebook</a></li>
+              <li><a href="#">YouTube</a></li>
+              <li><a href="#">WhatsApp</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div style="width:100%;text-align:center;margin-top:10px;color:var(--muted)">© <span id="year"></span> Michael's Mobile Repair</div>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
